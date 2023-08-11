@@ -1,3 +1,5 @@
+No specific order for this list.
+
 To do:
 * Migrate deployer to another type of CherryServer as Smart is reaching EoS. https://github.com/Stremio/stremio-beamup/issues/33
 * As CherryServers are bare metals, the better way would be to add another node and load balance probably (couldn't find a way to increase RAM for example).
