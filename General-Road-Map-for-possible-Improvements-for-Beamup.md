@@ -11,3 +11,4 @@ The environment can be temporal. This can allow more "aggressive" changes that w
 Done:
 * Lower swappiness value
 * Monitor services with PingDom (Insights).
+* https://github.com/Stremio/stremio-beamup/issues/35
