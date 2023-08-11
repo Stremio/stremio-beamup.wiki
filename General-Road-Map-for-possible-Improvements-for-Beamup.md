@@ -11,4 +11,4 @@ The environment can be temporal. This can allow more "aggressive" changes that w
 Done:
 * Lower swappiness value
 * Monitor services with PingDom (Insights).
-* https://github.com/Stremio/stremio-beamup/issues/35
+* [easynews addon not running - docker image exists and doesn't show in catalog #35](https://github.com/Stremio/stremio-beamup/issues/35)
